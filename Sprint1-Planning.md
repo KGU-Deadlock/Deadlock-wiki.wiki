@@ -16,5 +16,5 @@
 - [ ] OpenStack 관련 작업 진행
 
 #### AI
-- [ ] AWS 계정 생성/ 완료기준:
-- [ ] EC2 생성/ 완료기준:
+- [ ] STT&LLM model list up
+- [ ] Environment reseach
