@@ -17,5 +17,5 @@
         <li><a href="https://github.com/KGU-Deadlock/Deadlock-wiki/wiki/Frontend-Wiki"> 1. 🗒️ Frontend Wiki</a> </li>
         <li><a href="https://github.com/KGU-Deadlock/Deadlock-wiki/wiki/Backend-Wiki"> 2. ⚙️ Backend Wiki</a> </li>
         <li><a href="https://github.com/KGU-Deadlock/Deadlock-wiki/wiki/Cloud-wiki"> 3. ⛈ Cloud Wiki</a> </li>
-        <li><a href="https://github.com/KGU-Deadlock/Deadlock-wiki/wiki/FastAPI-server-wiki"> 4. 🤖 AI server Wiki</a> </li>
+        <li><a href="https://github.com/KGU-Deadlock/Deadlock-wiki/wiki/FastAPI-server-wiki"> 4. 🤖 AI Wiki</a> </li>
     </ul>
