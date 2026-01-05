@@ -65,8 +65,3 @@
 |----------------------|-----------------|------|------------------|
 | 스프린트 10 플래닝    | 2026년 5월 11일 |      | [Sprint10 플래닝](https://github.com/KGU-Deadlock/Deadlock-wiki/wiki/Sprint10-Planning) |
 | 스프린트 10 리뷰&회고 | 2026년 5월 25일 |      | [Sprint10 회고](https://github.com/KGU-Deadlock/Deadlock-wiki/wiki/Sprint-10-%ED%9A%8C%EA%B3%A0) |
-
-#### Sprint 11
-| 일정 항목          | 날짜 및 기간    | 비고 | 플래닝&회고 링크 |
-|-------------------|-----------------|------|------------------|
-| 스프린트 11 플래닝 | 2026년 5월 25일 |      | [Sprint11 플래닝](https://github.com/KGU-Deadlock/Deadlock-wiki/wiki/Sprint11-Planning) |
