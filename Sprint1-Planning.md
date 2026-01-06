@@ -8,11 +8,10 @@
 - [ ] 디자인
 
 #### BE
-- [ ] cloud ERD 설계
-- [ ] spring 버전과 java 버전 차이 및 해당 버전을 써야하는 근거 wiki 작성
-- [ ] 코드스타일 맞추기
+- [ ] ERD 설계 ( https://www.erdcloud.com/ 활용 ) 
+- [ ] 기술 스택 확정 및 초기 세팅: Java/Spring/DB 버전 확정 -> 사용 근거 Wiki 작성
+- [ ] 컨벤션 수립: 코드 스타일(Formatter), Git 브랜치 전략, 커밋 메시지 규칙 정의.
 - [ ] 에러 로그 방법 정의
-
 
 #### CL
 - [ ] OpenStack Network 관련 작업 진행
