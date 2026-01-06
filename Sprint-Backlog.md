@@ -14,6 +14,9 @@
 | OpenStack Logical Architecture | 이유성 | [Openstack Architecture]() |
 | STT Model list up | 이재원 | [STT Leaderboard](https://paperswithcode.com/task/speech-recognition) |
 | LLM Model list up | 신우철 | [GPT Flatform]() |
+| Figma Design | 한유진 | [Figma Design](https://www.figma.com/design/NOsN5EBJ11J0AiH8vOVGt7/%EC%8B%AC%EC%BA%A1?node-id=8114-1013&t=FdS2FbAH52TWm2pw-1) |
+| Project Setting | 한유진 | [Deadlock-Client](https://github.com/KGU-Deadlock/Deadlock-Client) |
+
 
 ### Sprint 2 (01.19. ~ 02.02.)
 | 업무 항목 | 담당자 | 링크 |
