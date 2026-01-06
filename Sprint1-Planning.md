@@ -17,4 +17,4 @@
 
 #### AI
 - [ ] STT&LLM model list up
-- [ ] Environment reseach
+- [ ] Environment search
