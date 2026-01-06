@@ -13,7 +13,7 @@
 | OpenStack Network Architecture | 이유성 | [Openstack Architecture]() |
 | OpenStack Logical Architecture | 이유성 | [Openstack Architecture]() |
 | STT Model list up | 이재원 | [Openstack Architecture]() |
-| LLM Model list up | 신우철 | [Openstack Architecture]() |
+| LLM Model list up | 신우철 | [[STT Leaderboard](https://paperswithcode.com/task/speech-recognition)] |
 
 ### Sprint 2 (01.19. ~ 02.02.)
 | 업무 항목 | 담당자 | 링크 |
