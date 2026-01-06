@@ -19,5 +19,4 @@
 - [ ] OpenStack Component별 설치 진행 및 문서 작성
 
 #### AI
-- [ ] AWS 계정 생성/ 완료기준:
-- [ ] EC2 생성/ 완료기준:
+- [ ] STT&LLM Demo
