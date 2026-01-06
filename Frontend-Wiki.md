@@ -19,12 +19,15 @@
 ## 🧑‍💻 2. 기술 스택
 ### 🧩 2-1 기본 스택
 
-- React
-- TypeScript
-- Tailwind CSS / styled-components
-- Zustand / React Query
-- Vite / Turbopack
-- Vitest / Playwright
+## 🧩 기술 스택
+
+| 구분 | 기술 |
+|:--|:--|
+| Framework | SolidStart |
+| Language | TypeScript |
+| Styling | Tailwind CSS |
+| State | Solid Store / Context |
+| Build | Vite |
 
 ## 🗂️ 3. 참고 자료
 ### 공식 문서
