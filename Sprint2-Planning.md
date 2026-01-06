@@ -13,7 +13,7 @@
 
 
 #### CL
-- [ ] OpenStack 관련 작업 진행
+- [ ] OpenStack Component별 설치 진행 및 문서 작성
 
 #### AI
 - [ ] AWS 계정 생성/ 완료기준:
