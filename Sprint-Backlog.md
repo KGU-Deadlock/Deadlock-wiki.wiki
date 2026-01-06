@@ -10,7 +10,7 @@
 ### Sprint 1 (01.05. ~ 01.19.)
 | 업무 항목 | 담당자 | 링크 |
 |---|---|---|
-|  |  |  |
+| OpenStack Network Architecture | 이유성 | [openstack network]() |
 
 ### Sprint 2 (01.19. ~ 02.02.)
 | 업무 항목 | 담당자 | 링크 |
