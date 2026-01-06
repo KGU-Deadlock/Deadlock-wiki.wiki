@@ -8,9 +8,10 @@
 - [ ] 모든 UI 화면 구현
 
 #### BE
-- [ ] cloud ERD 설계
-- [ ] spring 버전과 java 버전 차이 및 해당 버전을 써야하는 근거 wiki 작성
-
+- [ ] API 설계
+- [ ] TDD 방법론 적용을 통한 코드 개선 및 검증
+- [ ] 로그인 / 회원가입 API 개발
+- [ ] 메인화면 API 개발
 
 #### CL
 - [ ] OpenStack Component별 설치 진행 및 문서 작성
