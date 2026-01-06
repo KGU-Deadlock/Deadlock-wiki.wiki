@@ -13,7 +13,7 @@
 
 
 #### CL
-- [ ] OpenStack 관련 작업 진행
+- [ ] OpenStack Network 관련 작업 진행
 
 #### AI
 - [ ] STT&LLM model list up
