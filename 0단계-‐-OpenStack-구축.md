@@ -1,1 +1,6 @@
-test
+- OpenStack 사용 이유
+- OpenStack 대안 및 선정이유
+- OpenStack 노드 구성 (물리적 구성)
+    - desktop 1 , 라즈베리파이 2-4
+- network architecture
+- logical architecture
