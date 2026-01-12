@@ -1,5 +1,5 @@
 ### 목차 (Table of Contents)
-- [0단계 - OpenStack 구축]()
+- [0단계 - OpenStack 구축](https://github.com/KGU-Deadlock/Deadlock-wiki/wiki/0%EB%8B%A8%EA%B3%84-%E2%80%90-OpenStack-%EA%B5%AC%EC%B6%95)
 - [1단계 - Big Bang 방식 수작업 배포]()
 - [2단계 - Docker 컨테이너화 배포]()
 - [3단계 - 3tier 활용 배포]()
