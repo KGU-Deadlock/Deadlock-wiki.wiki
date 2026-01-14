@@ -66,8 +66,7 @@
 ## 컨벤션 수립
 
 ### 코드스타일
-
-
+#### [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)
 
 
 ### Git 브랜치 전략
