@@ -17,7 +17,7 @@
 | Figma Design | 한유진 | [Figma Design](https://www.figma.com/design/NOsN5EBJ11J0AiH8vOVGt7/%EC%8B%AC%EC%BA%A1?node-id=8114-1013&t=FdS2FbAH52TWm2pw-1) |
 | Project Setting | 한유진 | [Deadlock-Client](https://github.com/KGU-Deadlock/Deadlock-Client) |
 | 백엔드 사용 기술 조사/확정 | 이건아 | [기술 검토 및 선정]() |
-| 핵심 도메인 ERD 작성 | 이건아, 유승헌 | [ERD 설계]() |
+| 핵심 도메인 ERD 작성 | 이건아, 유승헌 | [ERD 설계](https://www.erdcloud.com/d/ZftWk3TY7RaS2MKb5) |
 
 
 ### Sprint 2 (01.19. ~ 02.02.)
