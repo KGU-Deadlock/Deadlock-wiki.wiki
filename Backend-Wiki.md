@@ -66,6 +66,8 @@
 ## 컨벤션 수립
 
 ### 코드스타일
+
+구글 자바 스타일 가이드 표준으로  진행합니다.
 #### [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)
 
 
