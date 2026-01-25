@@ -13,4 +13,4 @@
 - [ ] 모놀리식 배포 진행
 
 #### AI
-- [ ] BE API 연결 및 실행
+- [ ] Real time feedback search
