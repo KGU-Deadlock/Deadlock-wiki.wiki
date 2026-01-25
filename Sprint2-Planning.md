@@ -18,6 +18,7 @@
 
 #### CL
 - [ ] OpenStack Component별 설치 진행 및 문서 작성
+- [ ] github wiki page
 
 #### AI
 - [ ] STT&LLM Demo
