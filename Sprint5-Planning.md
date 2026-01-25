@@ -10,7 +10,7 @@
 - [ ] 면접페이지 API 개발
 
 #### CL
-- [ ] OpenStack Component별 설치 진행 및 문서 작성 마무리
+- [ ] 3-Tier arch 전환
 
 #### AI
 - [ ] BE API 연결 및 실행
