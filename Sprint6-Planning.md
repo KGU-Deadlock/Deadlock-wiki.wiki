@@ -13,4 +13,4 @@
 - [ ] OpenStack Component별 설치 진행 및 문서 작성 마무리
 
 #### AI
-- [ ] BE API 연결 및 실행
+- [ ] AI 면접관 개발
