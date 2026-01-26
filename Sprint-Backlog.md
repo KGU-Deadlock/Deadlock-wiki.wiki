@@ -31,7 +31,7 @@
 | 마이페이지 API 설계 (GET Info, Delete UserService, Update Info) | 유승헌 | [ISSUE](https://github.com/KGU-Deadlock/DeadLock-Server/issues/22) |
 | Oauth2 로그인 기능 구현 | 이건아 | [login](https://github.com/KGU-Deadlock/DeadLock-Server/issues/10) |
 | 회원가입 기능 구현 | 이건아 | [signup](https://github.com/KGU-Deadlock/DeadLock-Server/issues/11) |
-| 추후 MSA 구조 변환에 따른 Refector | 유승헌, 이건아 | [ISSUE](https://github.com/KGU-Deadlock/DeadLock-Server/issues/22) |
+| 추후 MSA 구조 변환에 따른 Refector | 유승헌, 이건아 | [ISSUE](https://github.com/KGU-Deadlock/DeadLock-Server/issues/24) |
 
 ### Sprint 3 (02.02. ~ 02.16.)
 | 업무 항목 | 담당자 | 링크 |
