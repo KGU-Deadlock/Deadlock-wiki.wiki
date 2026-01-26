@@ -28,6 +28,8 @@
 |---|---|---|
 | 모든 페이지 UI 개발 | 한유진 | [레포지토리](https://github.com/KGU-Deadlock/Deadlock-Client) |
 | STT 모델 세팅 | 이재원 | []() |
+| OpenStack Component 포함 architecture | 이유성 | []() |
+| Raspberry Pi 활용 OpenStack controller, compute 노드 구성 및 각 component 설치| 이유성 | []() |
 
 ### Sprint 3 (02.02. ~ 02.16.)
 | 업무 항목 | 담당자 | 링크 |
