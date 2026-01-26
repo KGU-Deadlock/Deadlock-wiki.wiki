@@ -28,6 +28,8 @@
 | STT 모델 세팅 | 이재원 | []() |
 | OpenStack Component 포함 architecture | 이유성 | []() |
 | Raspberry Pi 활용 OpenStack controller, compute 노드 구성 및 각 component 설치| 이유성 | []() |
+| 마이페이지 API 설계 (GET Info, Delete UserService, Update Info) | 유승헌 | [ISSUE](https://github.com/KGU-Deadlock/DeadLock-Server/issues/22) |
+| 추후 MSA 구조 변환에 따른 Refector | 유승헌, 이건아 | []() |
 
 ### Sprint 3 (02.02. ~ 02.16.)
 | 업무 항목 | 담당자 | 링크 |
