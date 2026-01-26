@@ -10,8 +10,6 @@
 ### Sprint 1 (01.05. ~ 01.19.)
 | 업무 항목 | 담당자 | 링크 |
 |---|---|---|
-| OpenStack Network Architecture | 이유성 | [Openstack Architecture]() |
-| OpenStack Logical Architecture | 이유성 | [Openstack Architecture]() |
 | STT Model list up | 이재원 | [STT Leaderboard](https://paperswithcode.com/task/speech-recognition) |
 | LLM Model list up | 신우철 | [LLM 엔진 기술 검토 및 최적 모델 결정](https://github.com/KGU-Deadlock/Deadlock-AI/blob/main/LLM_LIST.md) |
 | AI ENVIRONMENT | 신우철 | [AI 인프라 설계 및 정의](https://github.com/KGU-Deadlock/Deadlock-AI/blob/main/AI_ENVIRONMENT.md) |
