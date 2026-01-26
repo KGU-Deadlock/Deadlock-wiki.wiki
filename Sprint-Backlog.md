@@ -29,8 +29,8 @@
 | OpenStack Component 포함 architecture | 이유성 | []() |
 | Raspberry Pi 활용 OpenStack controller, compute 노드 구성 및 각 component 설치| 이유성 | []() |
 | 마이페이지 API 설계 (GET Info, Delete UserService, Update Info) | 유승헌 | [ISSUE](https://github.com/KGU-Deadlock/DeadLock-Server/issues/22) |
-| Oauth2 로그인 기능 구현 | 이건아 | [login](https://github.com/KGU-Deadlock/DeadLock-Server/issues/10) |
-| 회원가입 기능 구현 | 이건아 | [signup](https://github.com/KGU-Deadlock/DeadLock-Server/issues/11) |
+| Oauth2 로그인/회원가입 기능 구현 | 이건아 | [로그인](https://github.com/KGU-Deadlock/DeadLock-Server/issues/10), [회원가입](https://github.com/KGU-Deadlock/DeadLock-Server/issues/11) |
+| 메인페이지 API 기능 개발 | 유승헌, 이건아 |  |
 | 추후 MSA 구조 변환에 따른 Refector | 유승헌, 이건아 | [ISSUE](https://github.com/KGU-Deadlock/DeadLock-Server/issues/24) |
 
 ### Sprint 3 (02.02. ~ 02.16.)
