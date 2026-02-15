@@ -1,6 +1,6 @@
-## 0. Raspberry pi OS 설정
+## Raspberry pi OS 설정
 
-### 0.1 이미지 다운로드
+### 1. 이미지 다운로드
 
 Ubuntu 공식 사이트에서 Raspberry Pi 전용 서버 이미지를 다운로드한다.
 
@@ -9,7 +9,7 @@ Ubuntu 공식 사이트에서 Raspberry Pi 전용 서버 이미지를 다운로�
 - **이미지**: `ubuntu-24.04.3-preinstalled-server-arm64+raspi.img`
 - Desktop 모드가 아닌 **Server 이미지**를 선택한다 (CLI 전용, 경량)
 
-### 0.2 SD 카드 플래싱
+### 2. SD 카드 플래싱
 
 SD 카드 어댑터를 통해 PC에 연결한 뒤, **Win32 Disk Imager**를 사용하여 이미지를 SD 카드에 기록한다.
 
