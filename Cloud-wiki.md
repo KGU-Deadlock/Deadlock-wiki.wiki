@@ -1,10 +1,4 @@
-### 목차 (Table of Contents)
-- [0단계 - OpenStack 구축](https://github.com/KGU-Deadlock/Deadlock-wiki/wiki/0%EB%8B%A8%EA%B3%84-%E2%80%90-OpenStack-%EA%B5%AC%EC%B6%95)
-- [1단계 - Big Bang 방식 수작업 배포]()
-- [2단계 - Docker 컨테이너화 배포]()
-- [3단계 - 3tier 활용 배포]()
-
-## [관련 문서]()<br>
+## [관련 문서](https://github.com/KGU-Deadlock/Deadlock-wiki/wiki/CL-:-%EA%B4%80%EB%A0%A8%EB%AC%B8%EC%84%9C)<br>
 > **프로젝트의 인프라 전략과 기술 선택의 전개 과정을 담은 문서입니다.** 
 > 각 릴리즈 단계마다 서비스 규모, 운영 효율성, 안정성 요구에 따라 
 > **적합한 기술과 아키텍처를 도입하고 검증한 근거**를 기록합니다.
