@@ -36,7 +36,6 @@
 | 업무 항목 | 담당자 | 링크 |
 |---|---|---|
 | OpenStack Component별 설치 진행 및 문서 작성 마무리 | 이유성 | [OpenStack Component 구현](https://github.com/KGU-Deadlock/Deadlock-wiki/issues/13) |
-| DDNS 활용하여 외부 접속 허용| 이유성 | []() |
 | UI 및 상태 구조 선 구현 | 한유진 | []() |
 | mocking 기반 검증 완료 및 API 연동 대기 | 한유진 | []() |
 | 백엔드 서버 통신을 위한 API 개발 | AI |[]() |
