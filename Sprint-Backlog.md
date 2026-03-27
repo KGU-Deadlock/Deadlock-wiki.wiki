@@ -27,7 +27,6 @@
 | 기술 스택 선정 | 한유진 | [레포지토리](https://github.com/KGU-Deadlock/Deadlock-Client) |
 | STT 모델 세팅 | 이재원 | []() |
 | OpenStack Component 포함 architecture | 이유성 | [OpenStack Component 구현](https://github.com/KGU-Deadlock/Deadlock-wiki/issues/13) |
-| Raspberry Pi 활용 OpenStack controller, compute 노드 구성 및 각 component 설치| 이유성 | []() |
 | 마이페이지 API 설계 (GET Info, Delete UserService, Update Info) | 유승헌 | [ISSUE](https://github.com/KGU-Deadlock/DeadLock-Server/issues/22) |
 | Oauth2 로그인/회원가입 기능 구현 | 이건아 | [로그인](https://github.com/KGU-Deadlock/DeadLock-Server/issues/10), [회원가입](https://github.com/KGU-Deadlock/DeadLock-Server/issues/11) |
 | 메인페이지 API 기능 개발 | 유승헌, 이건아 |  |
@@ -41,7 +40,7 @@
 | UI 및 상태 구조 선 구현 | 한유진 | []() |
 | mocking 기반 검증 완료 및 API 연동 대기 | 한유진 | []() |
 | 백엔드 서버 통신을 위한 API 개발 | AI |[]() |
-| LLM 피드백 로직 구현 | 신우철 |[피드백 로직 구현](https://github.com/KGU-Deadlock/Deadlock-AI/blob/feedback/app/api/feedback.py) |
+| LLM 피드백 로직 구현 | AI |[]() |
 | 퀴즈 페이지 API 개발 | 이건아, 유승헌 | []() |
 | AI Agent와 통신 인터페이스 설계 & 구현(미완성시 타 API 구현) | 이건아 | []() |
 | Cloud Storage와 통신 인터페이스 설계 & 구현(미완성시 타 API 구현) | 유승헌| []() |
@@ -49,6 +48,8 @@
 ### Sprint 4 (02.16. ~ 03.02.)
 | 업무 항목 | 담당자 | 링크 |
 |---|---|---|
+| Server VPN 설정 | 이유성 | [vpn 설정]( https://github.com/KGU-Deadlock/Deadlock-wiki/issues/29) |
+| OpenStack Network 설정 | 이유성 | [neutron](https://github.com/KGU-Deadlock/Deadlock-wiki/issues/13?issue=KGU-Deadlock%7CDeadlock-wiki%7C18) |
 | React 기반으로 프로젝트 마이그레이션 | 한유진 | []() |
 | API 클라이언트 추상화 | 한유진 | []() |
 | AI 채점 기능 구현 및 연결 | 이건아 |  |
@@ -56,7 +57,6 @@
 | 관심도 info 기능 구현 | 유승헌 |  |
 | codeRabbit AI PR 분석기 추가 | 유승헌 |  |
 | 현재까지의 코드 리뷰 및 오류 수정 | 이건아, 유승헌 |  |
-| 피드백 프롬프트 엔지니어링 | 신우철 |[프롬프트 엔지니어링](https://github.com/KGU-Deadlock/Deadlock-AI/blob/feedback/app/services/ai_service.py) |
 
 ### Sprint 5 (03.02. ~ 03.16.)
 | 업무 항목 | 담당자 | 링크 |
