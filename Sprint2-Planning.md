@@ -18,6 +18,7 @@
 
 #### CL
 - [ ] OpenStack Component별 설치 진행 및 문서 작성
+- [ ] Raspberry Pi 활용 controller/compute 노드 구성 및 각 component 설치
 - [ ] github wiki page
 
 #### AI
