@@ -60,6 +60,7 @@
 ### Sprint 5 (03.02. ~ 03.16.)
 | 업무 항목 | 담당자 | 링크 |
 |---|---|---|
+| OpenStack Component 포함 architecture | 이유성 | [OpenStack Component 구현](https://github.com/KGU-Deadlock/Deadlock-wiki/issues/13) |
 | 프로젝트 문서화 및 코드 리팩토링 | 한유진 | []() |
 | Ranking System API 기능 개발 | 유승헌 | []() |
 | 문제풀이에 대한 연속 Streak 시스템 개발 | 유승헌 | []() |
