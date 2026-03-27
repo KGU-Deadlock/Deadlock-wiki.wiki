@@ -11,6 +11,7 @@
 
 #### CL
 - [ ] OpenStack Server 안정화 및 front-back 연동
+- [ ] Server 추가 고려
 
 #### AI
 - [ ] BE API 연결 및 실행
