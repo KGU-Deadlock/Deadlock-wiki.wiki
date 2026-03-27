@@ -10,7 +10,7 @@
 - [ ] 실시간 면접 매칭 설계 & 기술 사전 조사
 
 #### CL
-- [ ] 3-Tier arch 전환
+- [ ] OpenStack Server 안정화 및 front-back 연동
 
 #### AI
 - [ ] BE API 연결 및 실행
