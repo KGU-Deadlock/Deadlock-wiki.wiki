@@ -26,7 +26,7 @@
 |---|---|---|
 | 기술 스택 선정 | 한유진 | [레포지토리](https://github.com/KGU-Deadlock/Deadlock-Client) |
 | STT 모델 세팅 | 이재원 | []() |
-| OpenStack Component 포함 architecture | 이유성 | []() |
+| OpenStack Component 포함 architecture | 이유성 | [OpenStack Component 구현](https://github.com/KGU-Deadlock/Deadlock-wiki/issues/13) |
 | Raspberry Pi 활용 OpenStack controller, compute 노드 구성 및 각 component 설치| 이유성 | []() |
 | 마이페이지 API 설계 (GET Info, Delete UserService, Update Info) | 유승헌 | [ISSUE](https://github.com/KGU-Deadlock/DeadLock-Server/issues/22) |
 | Oauth2 로그인/회원가입 기능 구현 | 이건아 | [로그인](https://github.com/KGU-Deadlock/DeadLock-Server/issues/10), [회원가입](https://github.com/KGU-Deadlock/DeadLock-Server/issues/11) |
@@ -36,7 +36,7 @@
 ### Sprint 3 (02.02. ~ 02.16.)
 | 업무 항목 | 담당자 | 링크 |
 |---|---|---|
-| OpenStack Component별 설치 진행 및 문서 작성 마무리 | 이유성 | []() |
+| OpenStack Component별 설치 진행 및 문서 작성 마무리 | 이유성 | [OpenStack Component 구현](https://github.com/KGU-Deadlock/Deadlock-wiki/issues/13) |
 | DDNS 활용하여 외부 접속 허용| 이유성 | []() |
 | UI 및 상태 구조 선 구현 | 한유진 | []() |
 | mocking 기반 검증 완료 및 API 연동 대기 | 한유진 | []() |
