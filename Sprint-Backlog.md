@@ -41,7 +41,7 @@
 | UI 및 상태 구조 선 구현 | 한유진 | []() |
 | mocking 기반 검증 완료 및 API 연동 대기 | 한유진 | []() |
 | 백엔드 서버 통신을 위한 API 개발 | AI |[]() |
-| LLM 피드백 로직 구현 | AI |[]() |
+| LLM 피드백 로직 구현 | 신우철 |[피드백 로직 구현](https://github.com/KGU-Deadlock/Deadlock-AI/blob/feedback/app/api/feedback.py) |
 | 퀴즈 페이지 API 개발 | 이건아, 유승헌 | []() |
 | AI Agent와 통신 인터페이스 설계 & 구현(미완성시 타 API 구현) | 이건아 | []() |
 | Cloud Storage와 통신 인터페이스 설계 & 구현(미완성시 타 API 구현) | 유승헌| []() |
@@ -56,6 +56,7 @@
 | 관심도 info 기능 구현 | 유승헌 |  |
 | codeRabbit AI PR 분석기 추가 | 유승헌 |  |
 | 현재까지의 코드 리뷰 및 오류 수정 | 이건아, 유승헌 |  |
+| 피드백 프롬프트 엔지니어링 | 신우철 |[프롬프트 엔지니어링](https://github.com/KGU-Deadlock/Deadlock-AI/blob/feedback/app/services/ai_service.py) |
 
 ### Sprint 5 (03.02. ~ 03.16.)
 | 업무 항목 | 담당자 | 링크 |
