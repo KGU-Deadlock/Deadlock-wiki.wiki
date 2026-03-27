@@ -10,7 +10,8 @@
 - [ ] 면접페이지 API 개발
 
 #### CL
-- [ ] 모놀리식 배포 진행
+- [ ] OpenStack Network 구성
+- [ ] VPN 서버 구축
 
 #### AI
 - [ ] Real time feedback search
