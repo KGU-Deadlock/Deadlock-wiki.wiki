@@ -70,6 +70,7 @@
 ### Sprint 6 (03.16. ~ 03.30.)
 | 업무 항목 | 담당자 | 링크 |
 |---|---|---|
+| OpenStack Componet 구축 마무리 및 트러블 슈팅 | 이유성 | [OpenStack Component 구현](https://github.com/KGU-Deadlock/Deadlock-wiki/issues/13) |
 | 각 도메인에 대한 API 쿼리 생성 | 한유진 | []() |
 | 로그인 및 Reissue API 연동 | 한유진 | []() |
 | 홈, 스트릭, 랭킹 API 연동 | 한유진 | []() |
