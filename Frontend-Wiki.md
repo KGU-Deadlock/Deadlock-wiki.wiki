@@ -15,6 +15,9 @@
 
 > [5. 협업용 컨벤션 정의](https://github.com/KGU-Deadlock/Deadlock-wiki/wiki/FE-:-05-:-%ED%98%91%EC%97%85%EC%9A%A9-%EC%BB%A8%EB%B2%A4%EC%85%98-%EC%A0%95%EC%9D%98)
 
+> [6. 기술 심화](https://github.com/KGU-Deadlock/Deadlock-wiki/wiki/FE-:-06-:-%EA%B8%B0%EC%88%A0-%EC%8B%AC%ED%99%94)
+
+> [7. 사용 팁 및 규칙](https://github.com/KGU-Deadlock/Deadlock-wiki/wiki/FE-:-07-:-%EC%82%AC%EC%9A%A9-%ED%8C%81-%EB%B0%8F-%EA%B7%9C%EC%B9%99)
 
 
 ---
@@ -43,53 +46,5 @@
 | API | https://api.hellocs.site |
 | API Docs (Swagger) | https://api.hellocs.site/v3/api-docs |
 | Grafana | https://hellocs.site/grafana/ |
-
----
-
-## ✨ 8. 사용 팁 및 규칙
-
-### 8-1 개발 시작
-
-```bash
-# Web
-cd web && pnpm install && pnpm dev        # http://localhost:5173
-
-# Mobile
-cd mobile && npm install && npm start     # Expo dev server
-```
-
-### 8-2 API 타입 재생성
-
-백엔드 API가 변경됐을 때 실행:
-```bash
-cd web && pnpm generate:api-models
-```
-`.env`에 `API_SWAGGER_URL` 설정 필요.
-
-### 8-3 새 페이지 추가 체크리스트
-
-- [ ] `src/pages/<feature>/<PageName>.tsx` 생성
-- [ ] `src/app/stackflow-route.tsx`에 `{ name, component, path }` 등록
-- [ ] 필요 시 `src/api/<feature>/`, `src/model/<feature>/` 추가
-
-### 8-4 새 브릿지 기능 추가 체크리스트
-
-- [ ] `mobile/bridge/index.ts`의 `AppBridgeType`에 메서드 시그니처 추가
-- [ ] `bridge()` 구현체에 실제 로직 작성
-- [ ] 웹에서 `window.bridge.xxx()` 호출로 검증
-
-### 8-5 협업 주의사항
-
-- `api-models.ts`는 **자동생성 파일** — 직접 수정 금지, `pnpm generate:api-models`로만 갱신
-- 커밋 메시지 형식 미준수 시 `commitlint` 훅이 거부함
-- `main` 브랜치 push 시 GitHub Actions가 자동 빌드 + 배포 트리거됨 (web 경로 변경 시)
-- ESLint import 순서 위반 시 CI에서 실패 — 로컬에서 `pnpm lint` 먼저 확인
-
-### 8-6 Vite 개발 프록시
-
-로컬 개발 시 아래 경로는 `https://hellocs.site`로 프록시됨:
-- `/api/`
-- `/v3/`
-- `/swagger-ui/`
 
 ---
