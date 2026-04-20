@@ -8,17 +8,3 @@
 ### [CL : Phase 1 : Bastion Host 아키텍처, 보안구성 및 동작 원리](https://github.com/KGU-Deadlock/Deadlock-wiki/wiki/CL-:-Phase-1-:-Bastion-Host-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98,-%EB%B3%B4%EC%95%88%EA%B5%AC%EC%84%B1-%EB%B0%8F-%EB%8F%99%EC%9E%91-%EC%9B%90%EB%A6%AC)<br>
 ### [CL : Phase 1:  트러블슈팅 및 테스트](https://github.com/KGU-Deadlock/Deadlock-wiki/wiki/CL-:-Phase-1:--%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85-%EB%B0%8F-%ED%85%8C%EC%8A%A4%ED%8A%B8)<br>
 ### [CL : Phase 1 : 부록](https://github.com/KGU-Deadlock/Deadlock-wiki/wiki/CL-:-Phase-1-:-%EB%B6%80%EB%A1%9D)<br>
-
----
-
-
-- [1단계 - Big Bang 방식 수작업 배포]()
-- [2단계 - Docker 컨테이너화 배포]()
-- [3단계 - 3tier 활용 배포]()
-
-- OpenStack 사용 이유
-- OpenStack 대안 및 선정이유
-- OpenStack 노드 구성 (물리적 구성)
-    - desktop 1 , 라즈베리파이 2-4
-- network architecture
-- logical architecture
