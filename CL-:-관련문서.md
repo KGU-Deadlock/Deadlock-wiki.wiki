@@ -6,5 +6,4 @@
 ### [CL : Phase 1 : 네트워크 아키텍처](https://github.com/KGU-Deadlock/Deadlock-wiki/wiki/CL-:-Phase-1-:-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)<br>
 ### [CL : Phase 1 : VPN 구성 (WireGuard)](https://github.com/KGU-Deadlock/Deadlock-wiki/wiki/CL-:-Phase-1-:-VPN-%EA%B5%AC%EC%84%B1-(WireGuard))
 ### [CL : Phase 1 : Bastion Host 아키텍처, 보안구성 및 동작 원리](https://github.com/KGU-Deadlock/Deadlock-wiki/wiki/CL-:-Phase-1-:-Bastion-Host-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98,-%EB%B3%B4%EC%95%88%EA%B5%AC%EC%84%B1-%EB%B0%8F-%EB%8F%99%EC%9E%91-%EC%9B%90%EB%A6%AC)<br>
-<br>
 ### [CL : Phase 1 : 부록](https://github.com/KGU-Deadlock/Deadlock-wiki/wiki/CL-:-Phase-1-:-%EB%B6%80%EB%A1%9D)<br>
